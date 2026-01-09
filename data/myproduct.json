@@ -1,0 +1,199 @@
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":10,
+             "product_name":"Air coller",
+             "imgSrc":"../img/home7.jpeg",
+             "price":5000
+             },
+             {
+             "product_id":11,
+             "product_name":"Bread toaster",
+             "imgSrc":"../img/home2.jpeg",
+             "price":3500
+             },
+             {
+             "product_id":13,
+             "product_name":"Oven toaster",
+             "imgSrc":"../img/home3.jpeg",
+             "price":2500
+             },
+             {
+             "product_id":14,
+             "product_name":"Gas stove",
+             "imgSrc":"../img/home4.jpeg",
+             "price":1800
+             },
+             {
+             "product_id":15,
+             "product_name":"Air fryer",
+             "imgSrc":"../img/home5.jpeg",
+             "price":4500
+             },
+             {
+             "product_id":16,
+             "product_name":"Washing machine",
+             "imgSrc":"../img/home6.jpeg",
+             "price":10000
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+            "product_id":17,
+            "product_name":"Samosa",
+            "imgSrc":"../img/food 1.jpeg",
+            "price":10
+            },
+            {
+            "product_id":18,
+            "product_name":"Chicken Biriyani",
+            "imgSrc":"../img/food2.jpeg",
+            "price":199
+            },
+            {
+            "product_id":19,
+            "product_name":"Noodles",
+            "imgSrc":"../img/food3.jpeg",
+            "price":150
+            },
+            {
+            "product_id":20,
+            "product_name":"Pasta",
+            "imgSrc":"../img/food8.jpeg",
+            "price":150
+            },
+            {
+            "product_id":21,
+            "product_name":"Dosa",
+            "imgSrc":"../img/food6.jpeg",
+            "price":40
+            },
+            {
+            "product_id":22,
+            "product_name":"idle",
+            "imgSrc":"../img/food7.jpeg",
+            "price":20
+            }]
+            
+ },
+ {
+ "filter_id":3,
+ "products":[{
+             "product_id":23,
+             "product_name":"The Magic ",
+             "imgSrc":"../img/book1.jpeg",
+             "price":600
+             },
+             {
+             "product_id":24,
+             "product_name":"Psycology of Money",
+             "imgSrc":"../img/book2.jpeg",
+             "price":500
+             },
+             {
+             "product_id":25,
+             "product_name":"Talking  Psycopaths",
+             "imgSrc":"../img/book3.jpeg",
+             "price":500
+             },
+             {
+             "product_id":26,
+             "product_name":"The witching",
+             "imgSrc":"../img/book4.jpeg",
+             "price":600
+             },
+             {
+             "product_id":27,
+             "product_name":"Death Note",
+             "imgSrc":"../img/book5.jpeg",
+             "price":1500
+             },
+             {
+             "product_id":28,
+             "product_name":"Bhagavad Gita",
+             "imgSrc":"../img/book7.jpeg",
+             "price":600
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":29,
+              "product_name":"brown shirt",
+              "imgSrc":"../img/mens1.jpeg",
+              "price":399
+              },
+              {
+              "product_id":30,
+              "product_name":"Jeans",
+              "imgSrc":"../img/mens8.jpeg",
+              "price":650
+              },
+              {
+              "product_id":31,
+              "product_name":"mom fit jean",
+              "imgSrc":"../img/mens wear6.jpeg",
+              "price":650
+              },
+              {
+              "product_id":32,
+              "product_name":" cord set",
+              "imgSrc":"../img/mens4.jpeg",
+              "price":399
+              },
+              {
+              "product_id":33,
+              "product_name":"stripe shirt",
+              "imgSrc":"../img/mens5.jpeg",
+              "price":399
+              },
+              {
+              "product_id":34,
+              "product_name":"Baggy jean",
+              "imgSrc":"../img/mens wear7.jpeg",
+              "price":660
+              }]
+ },
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":35,
+              "product_name":"Chinese Traditional",
+              "imgSrc":"../img/womens wear 1.jpeg",
+              "price":100
+              },
+              {
+              "product_id":36,
+              "product_name":"Long Sleeve",
+              "imgSrc":"../img/womens wear 2.jpeg",
+              "price":199
+              },
+              {
+              "product_id":37,
+              "product_name":"Lyaner set",
+              "imgSrc":"../img/womens wear 3.jpeg",
+              "price":499
+              },
+              {
+              "product_id":38,
+              "product_name":"Co-ord Sets",
+              "imgSrc":"../img/women7.jpeg",
+              "price":499
+              },
+              {
+              "product_id":39,
+              "product_name":"Japan Vintage ",
+              "imgSrc":"../img/womens wear 5.jpeg",
+              "price":399
+              },
+              {
+              "product_id":40,
+              "product_name":"Jeans",
+              "imgSrc":"../img/womens wear6.jpeg",
+              "price":399
+              }]
+ 
+}
+]
